@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Friends Collections</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background: #4db6ff;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Slider container */
+.banner-slider {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+}
+
+/* Moving track */
+.banner-track {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  animation: slideBanner 12s infinite ease-in-out;
+}
+
+/* Individual banner */
+.banner {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.banner img {
+  object-fit: cover;
+}
+
+/* Animation timing */
+@keyframes slideBanner {
+  0%   { transform: translateX(0); }
+  30%  { transform: translateX(0); }
+
+  35%  { transform: translateX(-100%); }
+  65%  { transform: translateX(-100%); }
+
+  70%  { transform: translateX(-200%); }
+  100% { transform: translateX(-200%); }
+
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  .banner-slider {
+    height: 220px;
+  }
+}
+
+
+/* Grid */
+.section-title {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 20px;
+}
+
+.img-box {
+  height: auto;
+  background: #eee;
+  border-radius: 8px;
+}
+
+.img-box .img{
+  display: flex;
+  margin: auto;
+  align-items: center;
+  object-fit: cover;
+   width: 100%; /* Image takes the full width of the container */
+  height: 100%; /* Image takes the full height of the container */
+  border: 3px solid black;
+}
+
+
+.qr-location-section{
+  border: dashed;
+}
+
+.qr-location-section .qr h1{
+  text-align: center;
+  text-decoration: bold;
+  color: blue;
+}
+
+.qr-location-section .arrow-and-image .qr-image{
+  text-align: center;
+  margin-left: 500px;
+  height: 20%;
+  width: 25%;
+  border: 2px solid black;
+}
+
+
+.ribbon{
+  font-size: 22px;
+  width: 500px;
+  background-color: #df3030;
+  color: #ffffff;
+  text-align: center;
+  padding: 1em 2em;
+  margin: 2em auto;
+  position: relative;
+}
+
+.ribbon:before{
+  content: "";
+  position: absolute;
+  border: 1.5em solid #df3030;
+  left: -2em;
+  border-left-color: transparent;
+}
+
+.ribbon:after{
+  content: "";
+  position: absolute;
+  border: 1.5em solid #df3030;
+  right: -2em;
+  border-right-color: transparent;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  background: #25D366;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  overflow: hidden;
+  width: 55px;
+  transition: width 0.4s ease;
+  z-index: 9999;
+}
+
+.whatsapp-float img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.whatsapp-float span {
+  margin-left: 10px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  width: 160px;
+}
+
+.whatsapp-float:hover span {
+  opacity: 1;
+}
+
+</style>
+<body>
+
+<header>
+  <h1>Friends Collections</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+<section class="home">
+<!-- Auto Banner Slider -->
+<div class="banner-slider">
+  <div class="banner-track">
+
+    <div class="banner">
+      <img src="stationery.png" alt="Stationery Items">
+    </div>
+
+    <div class="banner">
+      <img src="toy.png" alt="Toys & Board Games">
+    </div>
+
+    <div class="banner">
+      <img src="gift.png" alt="Gift Articles">
+    </div>
+
+  </div>
+</div>
+
+
+<div class="ribbon">
+  <strong>Our Products</strong>
+</div>
+
+
+
+<!-- 3 x 10 Image Grid (place images later) -->
+<div class="grid">
+  <!-- 30 empty placeholders -->
+  <div class="img-box"><img class="img" src="1.jpeg"></div><div class="img-box"><img class="img" src="2.jpeg"></div><div class="img-box"><img class="img" src="3.jpeg"></div>
+  <div class="img-box"><img class="img" src="4.jpeg"></div><div class="img-box"><img class="img" src="5.jpeg"></div><div class="img-box"><img class="img" src="6.jpeg"></div>
+  <div class="img-box"><img class="img" src="7.jpeg"></div><div class="img-box"><img class="img" src="8.jpeg"></div><div class="img-box"><img class="img" src="9.jpeg"></div>
+  <div class="img-box"><img class="img" src="1.jpeg"></div><div class="img-box"><img class="img" src="1.jpeg"></div><div class="img-box"><img class="img" src="1.jpeg"></div>
+  <div class="img-box"><img class="img" src="1.jpeg"></div><div class="img-box"><img class="img" src="1.jpeg"></div><div class="img-box"><img class="img" src="1.jpeg"></div>
+  <div class="img-box"></div><div class="img-box"></div><div class="img-box"></div>
+  <div class="img-box"></div><div class="img-box"></div><div class="img-box"></div>
+  <div class="img-box"></div><div class="img-box"></div><div class="img-box"></div>
+  <div class="img-box"></div><div class="img-box"></div><div class="img-box"></div>
+  <div class="img-box"></div><div class="img-box"></div><div class="img-box"></div>
+</div>
+
+<section class="qr-location-section">
+  <div class="qr">
+    <h1>Scan the QR code for location</h1>
+  </div>
+  
+
+  <div class="arrow-and-image">
+    <!-- QR / Location Image -->
+    <img src="qr.jpg" alt="Location QR Code" class="qr-image">
+</section>
+
+<footer>
+  © 2004 Friends Collections. All Rights Reserved.
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919722247111" target="_blank" class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  <span>WhatsApp</span>
+</a>
+
+</section>
+
+<script>
+let currentSlide = 0;
+const track = document.querySelector(".banner-track");
+const slidesCount = document.querySelectorAll(".banner-slide").length;
+
+function autoSlide() {
+  // pause 1 second
+  setTimeout(() => {
+    currentSlide++;
+    if (currentSlide >= slidesCount) {
+      currentSlide = 0;
+    }
+    track.style.transform = `translateX(-${currentSlide * 100}%)`;
+  }, 2000);
+}
+
+// slide every 3 seconds
+setInterval(autoSlide, 3000);
+
+</script>
+</body>
+</html>
